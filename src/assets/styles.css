@@ -319,6 +319,7 @@ footer .footer_copyright {
 .pricing_wrapper {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
 }
 
 .pricing_wrapper .pricing_item {
@@ -362,6 +363,8 @@ footer .footer_copyright {
 
 .pricing_inner_wrapper .pricing_buttons {
   text-align: center;
+  display: flex;
+  justify-content: center;
 }
 
 /*====================

@@ -8,6 +8,7 @@ import Featured from './components/featured/index';
 import ConcertInfo from './components/concertinfo';
 import './assets/styles.css'
 import HighLights from './components/highlights';
+import Pricing from './components/pricing';
 
 
 
@@ -37,8 +38,8 @@ function App() {
         <Header></Header>
         <Featured> </Featured>
         <ConcertInfo></ConcertInfo>
-        
         <HighLights></HighLights>
+        <Pricing></Pricing>
 
       </div>
     </ThemeProvider>

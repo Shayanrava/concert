@@ -5,7 +5,7 @@ import icon_ticket from "../../assets/icons/ticket.png"
 function MyButton(props) {
 
     return (
-        <Button variant="contained" href={props.link} size="small" style={{
+        <Button variant="contained" href={props.link}  style={{
             backgroundColor: props.bck,
             color: props.color,
         }}>
