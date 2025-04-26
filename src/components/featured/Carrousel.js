@@ -15,8 +15,8 @@ function Carrousel() {
     };
 
     return (
-        <div>
-            <Slider {...settings} style={{width:"100%" , Margin:"0px" }}>
+        <div >
+            <Slider {...settings} >
                 <div>
                     <div className="carrousel_image" style={{ background: `url(${slide_1})`, height: `${window.innerHeight}px`}} />
                 </div>
