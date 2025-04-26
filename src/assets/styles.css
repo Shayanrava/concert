@@ -1,9 +1,13 @@
+/* ctr+ f  for search */
 body {
   margin: 0;
   padding: 0;
   overflow-x: hidden;
   height: 100%;
 
+}
+.test-color{
+  color: #2e7d32;
 }
 
 .bck_black {
@@ -24,7 +28,7 @@ body {
 
 .iconImage {
   width: 20px;
-  margin-right: 10px;
+  margin-left: 10px;
 }
 
 .center_wrapper {
