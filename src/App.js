@@ -10,6 +10,7 @@ import './assets/styles.css'
 import HighLights from './components/highlights';
 import Pricing from './components/pricing';
 import Location from './components/location';
+import Footer from './components/header_footer/footer';
 
 
 
@@ -41,6 +42,7 @@ function App() {
         <HighLights></HighLights>
         <Pricing></Pricing>
         <Location></Location>
+        <Footer></Footer>
 
       </div>
     </ThemeProvider>
