@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/concert/static/css/main.fae3d6c8.css",
+    "main.js": "/concert/static/js/main.249af56a.js",
+    "static/media/mo_1.jpg": "/concert/static/media/mo_1.8ee2ff186c9eb5e6ec69.jpg",
+    "static/media/mo_2.jpg": "/concert/static/media/mo_2.8b8007bf654d63629efd.jpg",
+    "static/media/mo_3.jpg": "/concert/static/media/mo_3.4547f8f9b286bcf8116a.jpg",
+    "index.html": "/concert/index.html",
+    "main.fae3d6c8.css.map": "/concert/static/css/main.fae3d6c8.css.map",
+    "main.249af56a.js.map": "/concert/static/js/main.249af56a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fae3d6c8.css",
+    "static/js/main.249af56a.js"
+  ]
+}
