@@ -3,7 +3,7 @@ import { Slide } from 'react-reveal'
 import { digitsEnToFa } from 'persian-tools2';
 
 function Countdown() {
-    const dedline = "May, 9,2025"
+    const dedline = "May, 9,2026"
     const [days, setDays] = useState("00")
     const [hours, setHours] = useState("00")
     const [minutes, setMinutes] = useState("00")
